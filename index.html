@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperatura Pudahuel</title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+
+    <main>
+        <section class="datos">
+            <div>
+                <h2>
+                   Ultima Temperatura 
+                </h2>
+                <p id="dato-LastTemp">Temp</p>
+            </div>
+            <div>
+                <h2>Variacion por registro</h2>
+                 <p id="dato-Variacion">Var</p>
+            </div>
+            <div>
+                <h2>Temperatura mínima</h2>
+                <p id="dato-Minimo">Min</p>
+            </div>
+            <div>
+                <h2>Total mediciones</h2>
+                <p id="dato-mediciones">Total</p>
+            </div>
+        </section>
+        <section class="Graficos">
+            <div>
+                <h2>Evolutivo</h2>
+                 <canvas id="TemLinea"></canvas>
+            </div>
+            <div>
+                <h2>Tabla registros</h2>
+                <table>
+                    <tr>
+                        <thead>
+                            <th>Fecha</th>
+                            <th>Temperatura</th>
+                            <th>Variacion</th>
+                        </thead>
+                    </tr>
+                    <tr>
+                        <tbody id="datosTabla"></tbody>
+                    </tr>
+                </table>
+            </div>
+           
+            
+        </section>
+        
+    </main>
+    <script src="./assets/js/main.js" type="module"></script>
+</body>
+</html>
